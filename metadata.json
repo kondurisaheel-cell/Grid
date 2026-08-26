@@ -1,0 +1,6 @@
+{
+  "name": "GRID AI — Emergency Blood Response Network",
+  "description": "Geographical Response for Immediate Donors. AI-powered real-time emergency blood coordination, compatibility matching, and live inventory intelligence.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
